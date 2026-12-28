@@ -26,9 +26,11 @@ Un seul animal pour tout Internet, fait d'une chaîne fermée de maillons et de 
 
 - Une contribution est une seule pièce, dessinée en SVG sur fond transparent dans un cadre carré qu'elle remplit : élément racine en largeur et hauteur 100 %, SVG avec viewBox="0 0 100 100".
 - L'emplacement « maillon:a,b » place la pièce sur un nouveau maillon, à l'extérieur du corps : sa base touche le milieu du bord bas du cadre et elle pousse vers le haut.
-- L'emplacement « case:a,b,c » place la pièce dans une nouvelle case, à l'intérieur du corps : elle est centrée, avec un peu de marge autour.
+- L'emplacement « case:a,b,c » place la pièce dans une nouvelle case, à l'intérieur du corps : elle est centrée et touche presque les bords du cadre.
 - Style : aplats de couleur, formes rondes, sans contour noir. Couleurs de base : rouge #d1495b, prune #7a1f4b, crème #fff7e3, turquoise #3bb3a3, bleu #4d9de0, violet #6a4c93.
 - La pièce peut bouger doucement en CSS. Le nom est court et drôle, sans texte dans le dessin.
+- Percer un trou dans le corps est permis : c'est une pièce comme une autre, avec le mot « trou » dans son nom. TRUE découpe lui-même l'ouverture, qui laisse voir le fond. Dessiner seulement le bord du trou, centré, et laisser le milieu transparent.
+- Le dessin occupe presque tout le cadre, sans grande marge vide.
 - Ne jamais redessiner la créature entière, sa chaîne, ses cases ni son décor.
 
 ## Priorités secondaires
