@@ -21,6 +21,8 @@ Un seul animal pour tout Internet, fait d'une chaîne fermée de maillons et de 
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : pouvoir zoomer sur une partie de l’animal
 
 ## Priorités primordiales
 
