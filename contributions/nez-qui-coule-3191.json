@@ -1,0 +1,13 @@
+{
+  "name": "nez-qui-coule",
+  "createdAt": "2026-12-28T15:01:31.634Z",
+  "anchor": "case:c2,coeur,graine",
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "un gros nez qui coule",
+  "buildsOn": [
+    "tentacule-a-ventouses-c381",
+    "trou-qui-souffle-5fb8"
+  ],
+  "supersedes": []
+}
