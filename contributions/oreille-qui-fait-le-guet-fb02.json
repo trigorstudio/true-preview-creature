@@ -1,0 +1,13 @@
+{
+  "name": "oreille-qui-fait-le-guet",
+  "createdAt": "2026-12-29T12:49:15.578Z",
+  "anchor": "maillon:m2,main",
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "une oreille pointu",
+  "buildsOn": [
+    "tentacule-a-ventouses-c381",
+    "nez-qui-coule-3191"
+  ],
+  "supersedes": []
+}
